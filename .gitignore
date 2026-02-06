@@ -1,0 +1,14 @@
+# Secrets - bundled locally for ask deploy but never committed
+lambda/gcp-sa-key.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# ASK CLI
+.ask/
+
+# OS
+.DS_Store

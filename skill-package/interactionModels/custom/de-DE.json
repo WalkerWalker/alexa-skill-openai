@@ -1,0 +1,99 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "mein freund",
+      "intents": [
+        {
+          "name": "CatchAllIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "ich möchte sagen {query}",
+            "ich möchte fragen {query}",
+            "erzähl mir {query}",
+            "ich möchte wissen {query}",
+            "sag mir {query}",
+            "hilf mir mit {query}",
+            "reden wir über {query}",
+            "ich denke {query}",
+            "weißt du {query}",
+            "erzähle mir von {query}",
+            "kannst du mir sagen {query}",
+            "lass uns über {query} reden",
+            "was ist mit {query}",
+            "hallo freund {query}"
+          ]
+        },
+        {
+          "name": "SwitchLanguageIntent",
+          "slots": [
+            {
+              "name": "language",
+              "type": "LanguageType"
+            }
+          ],
+          "samples": [
+            "wechsle zu {language}",
+            "sprich {language}",
+            "ändere die Sprache zu {language}",
+            "auf {language} wechseln",
+            "bitte sprich {language}",
+            "ich möchte {language} sprechen"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "LanguageType",
+          "values": [
+            {
+              "name": {
+                "value": "Deutsch",
+                "synonyms": [
+                  "German"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Englisch",
+                "synonyms": [
+                  "English"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Chinesisch",
+                "synonyms": [
+                  "Chinese",
+                  "Mandarin"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

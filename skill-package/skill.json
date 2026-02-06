@@ -1,0 +1,73 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "de-DE": {
+          "summary": "Chatte mit deinem AI-Freund",
+          "examplePhrases": [
+            "Alexa, öffne AI Freund",
+            "Alexa, starte AI Freund",
+            "Alexa, frage AI Freund"
+          ],
+          "keywords": [
+            "AI",
+            "Chat",
+            "Kinder",
+            "Gespräch"
+          ],
+          "name": "AI Freund",
+          "description": "Ein kinderfreundlicher AI-Chatpartner, der auf Chinesisch, Deutsch und Englisch mit Kindern plaudern kann."
+        },
+        "en-US": {
+          "summary": "Chat with your AI buddy",
+          "examplePhrases": [
+            "Alexa, open AI Buddy",
+            "Alexa, start AI Buddy",
+            "Alexa, ask AI Buddy"
+          ],
+          "keywords": [
+            "AI",
+            "chat",
+            "kids",
+            "conversation"
+          ],
+          "name": "AI Buddy",
+          "description": "A kid-friendly AI chat companion that can talk to children in Chinese, German, and English."
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Launch the skill and have a conversation. Say 'switch to German' to change languages.",
+      "category": "EDUCATION_AND_REFERENCE",
+      "distributionCountries": [
+        "US",
+        "DE"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "interfaces": [],
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:466255695036:function:ask-aibuddy-default-default-1770408810434"
+        }
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "isChildDirected": true,
+      "usesPersonalInfo": false,
+      "locales": {
+        "de-DE": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        },
+        "en-US": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        }
+      }
+    }
+  }
+}
